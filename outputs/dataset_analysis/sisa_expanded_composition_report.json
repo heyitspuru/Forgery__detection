@@ -1,0 +1,41 @@
+{
+  "total_images": 1139,
+  "document_types": {
+    "aadhaar": {
+      "count": 487,
+      "percentage": 42.756804214223,
+      "samples": [
+        "aadhaar_0000.jpg",
+        "aadhaar_0001.jpg",
+        "aadhaar_0002.jpg",
+        "aadhaar_0003.jpg",
+        "aadhaar_0004.jpg"
+      ],
+      "relevant": true
+    },
+    "pan": {
+      "count": 151,
+      "percentage": 13.257243195785778,
+      "samples": [
+        "pan_0000.jpg",
+        "pan_0001.jpg",
+        "pan_0002.jpg",
+        "pan_0003.jpg",
+        "pan_0004.jpg"
+      ],
+      "relevant": true
+    },
+    "unknown": {
+      "count": 501,
+      "percentage": 43.98595258999122,
+      "samples": [
+        "100backside_blurred.jpg",
+        "100backside_hue_sat_adjusted.jpg",
+        "100backside_scaled_down.jpg",
+        "100backside_scaled_up.jpg",
+        "100front_hue_sat_adjusted.jpg"
+      ],
+      "relevant": false
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "original_count": 1139,
+  "relevant_count": 638,
+  "duplicates_removed": 0,
+  "final_unique_count": 139,
+  "by_type": {
+    "aadhaar": 13,
+    "pan": 126
+  },
+  "output_path": "data\\raw\\sisa_expanded_filtered"
+}

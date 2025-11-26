@@ -1,0 +1,115 @@
+{
+    "models": {
+        "MobileNetV2": {
+            "test_loss": 1.3574849367141724,
+            "test_accuracy": 0.9745222926139832,
+            "test_precision": 0.9677419066429138,
+            "test_recall": 0.9890109896659851,
+            "classification_report": {
+                "fake": {
+                    "precision": 0.984375,
+                    "recall": 0.9545454545454546,
+                    "f1-score": 0.9692307692307692,
+                    "support": 66.0
+                },
+                "real": {
+                    "precision": 0.967741935483871,
+                    "recall": 0.989010989010989,
+                    "f1-score": 0.9782608695652174,
+                    "support": 91.0
+                },
+                "accuracy": 0.9745222929936306,
+                "macro avg": {
+                    "precision": 0.9760584677419355,
+                    "recall": 0.9717782217782218,
+                    "f1-score": 0.9737458193979933,
+                    "support": 157.0
+                },
+                "weighted avg": {
+                    "precision": 0.9747341791658105,
+                    "recall": 0.9745222929936306,
+                    "f1-score": 0.9744647764309907,
+                    "support": 157.0
+                }
+            },
+            "confusion_matrix": [
+                [
+                    63,
+                    3
+                ],
+                [
+                    1,
+                    90
+                ]
+            ],
+            "fake_recall": 0.9545454545454546,
+            "real_recall": 0.989010989010989,
+            "fake_precision": 0.984375,
+            "real_precision": 0.967741935483871
+        },
+        "ViT": {
+            "test_loss": 0.23879854381084442,
+            "test_accuracy": 0.9044585824012756,
+            "test_precision": 0.8725489974021912,
+            "test_recall": 0.9780219793319702,
+            "classification_report": {
+                "fake": {
+                    "precision": 0.9636363636363636,
+                    "recall": 0.803030303030303,
+                    "f1-score": 0.8760330578512396,
+                    "support": 66.0
+                },
+                "real": {
+                    "precision": 0.8725490196078431,
+                    "recall": 0.978021978021978,
+                    "f1-score": 0.9222797927461139,
+                    "support": 91.0
+                },
+                "accuracy": 0.9044585987261147,
+                "macro avg": {
+                    "precision": 0.9180926916221034,
+                    "recall": 0.8905261405261404,
+                    "f1-score": 0.8991564252986768,
+                    "support": 157.0
+                },
+                "weighted avg": {
+                    "precision": 0.9108405145497689,
+                    "recall": 0.9044585987261147,
+                    "f1-score": 0.9028384901788419,
+                    "support": 157.0
+                }
+            },
+            "confusion_matrix": [
+                [
+                    53,
+                    13
+                ],
+                [
+                    2,
+                    89
+                ]
+            ],
+            "fake_recall": 0.803030303030303,
+            "real_recall": 0.978021978021978,
+            "fake_precision": 0.9636363636363636,
+            "real_precision": 0.8725490196078431
+        }
+    },
+    "training_times": {
+        "MobileNetV2": 437.74107551574707,
+        "ViT": 391.96347284317017
+    },
+    "config": {
+        "data_path": "data/final_clean",
+        "output_dir": "outputs/model_comparison",
+        "models_dir": "models",
+        "img_size": [
+            224,
+            224
+        ],
+        "batch_size": 32,
+        "epochs": 20,
+        "learning_rate": 0.0001,
+        "random_seed": 42
+    }
+}

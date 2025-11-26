@@ -1,0 +1,85 @@
+======================================================================
+DATASET QUALITY ANALYSIS REPORT
+======================================================================
+
+Total Images: 728
+   Train: 506
+   Val:   108
+   Test:  114
+
+----------------------------------------------------------------------
+QUALITY ISSUES SUMMARY
+----------------------------------------------------------------------
+
+Total Issues Found: 225
+
+LOW CONTRAST (43 files):
+   • aadhaar_01171371220011_aadharBack-1-_png.rf.c95deb54f9d37ac8e1a21f97360c6117.jpg
+   • aadhaar_01563375170014_aadharBack_png.rf.ee663defe7e6f30be9c76fd95f85fec7.jpg
+   • aadhaar_Dinesh35_aadharBack_png.rf.77ae7cfb0c1d5191b9b775936a19a75c.jpg
+   • aadhaar_IPPBAND00633_aadharBack_png.rf.1dd814668466701c3389c75bd484770e.jpg
+   • aadhaar_real_9334343551_jpg.rf.1016db0414ff46060475f651a0c4692e.jpg
+   ... and 38 more
+
+POOR LIGHTING (7 files):
+   • aadhaar_BHRET1428_aadharFront_png.rf.8d4e5b532827c1118ae46238066decb5.jpg
+   • pan_real_Sample_Image-10-_jpeg.rf.fe41788c743713728f995b0af9409ebd.jpg
+   • pan_real_SPSR9215_jpg.rf.2276e55a23fbc931a2d002c9dcb52a36.jpg
+   • aadhaar_synthetic_fake_0043_01171371220011_aadharFront-1-_png.rf.1de97e00f149ab16376aa0140ada3200.jpg
+   • aadhaar_synthetic_fake_0135_SwaMH000142_8605911016_AadhaarBack_png.rf.295c5757a90aa5a4ea90012c4e2d6a79.jpg
+   ... and 2 more
+
+BLURRY (32 files):
+   • aadhaar_KUMOD1993_aadharFront_png.rf.ee782d737b1cedeac3c8bbd5d255353a.jpg
+   • aadhaar_Pramod255_aadharFront-1-_png.rf.cf39fb8fd43c85eddb2b4b13ff3368b7.jpg
+   • aadhaar_rcash9304637313_aadharFront_png.rf.d23a14cf83670ec27a47e4af7b4d7fde.jpg
+   • aadhaar_real_01654542430013_jpg.rf.e4316cfce3890a15ce85df09397daeb6.jpg
+   • aadhaar_SDPLRIZA_aadharFront_png.rf.786ebcc37b630996813f686c8972af8d.jpg
+   ... and 27 more
+
+LOW RESOLUTION (105 files):
+   • aadhaar_5838Aadhar-is-identified-as-SSN-US-_jpg.rf.25f5c21c9fd65920588507e8a9dc7983.jpg
+   • aadhaar_5838Aadhar-is-identified-as-SSN-US-_jpg.rf.df3d41b2d368d55b04b08ac64a77da1c.jpg
+   • pan_Pan11_jpg.rf.e6488aa00b2152b3470d631304688e20.jpg
+   • pan_Pan12_jpg.rf.37a2368484f718fe7db4ece72eed06d2.jpg
+   • pan_Pan12_jpg.rf.3c97051379b9bc9939f8560ff3c0ad84.jpg
+   ... and 100 more
+
+TINY FILE (28 files):
+   • pan_Pan12_jpg.rf.e378654f8056c596fda9ea3e31209544.jpg
+   • pan_Pan13_jpg.rf.fd30f494229aecf5137060a6d9e388df.jpg
+   • pan_Pan15_jpg.rf.a6675a0fcc3819a0348cc69abd2c0f3d.jpg
+   • pan_Pan17_jpg.rf.b35261b1bd7524ff1a1466f84ffc583a.jpg
+   • pan_Pan18_jpg.rf.20d6c024165c8adf4bb5ae36bb849ca0.jpg
+   ... and 23 more
+
+----------------------------------------------------------------------
+RECOMMENDATIONS FOR IMPROVEMENT
+----------------------------------------------------------------------
+📊 SMALL DATASET: Only 728 images. Recommend:
+   • Collect more real-world samples (target: 2000+ images)
+   • Increase data augmentation intensity
+   • Use transfer learning with frozen base layers
+
+📏 LOW RESOLUTION: 105 images below 200x200
+   • Consider removing very low-res images
+   • Upscale using super-resolution techniques
+
+🧠 MODEL IMPROVEMENT SUGGESTIONS:
+
+   MobileNetV2:
+   • Unfreeze more layers (currently only top layers trainable)
+   • Use progressive unfreezing (train top, then unfreeze gradually)
+   • Try MobileNetV3 or EfficientNet for better performance
+   • Increase dropout rate (0.5 → 0.6) to reduce overfitting
+   • Use cosine annealing learning rate schedule
+
+   Vision Transformer:
+   • Reduce patch size (16 → 8) for better detail capture
+   • Decrease model complexity for small dataset:
+     - Reduce transformer layers (8 → 4)
+     - Reduce projection dim (64 → 32)
+   • Use pre-trained ViT weights if available
+   • Apply stronger regularization (dropout, weight decay)
+
+======================================================================

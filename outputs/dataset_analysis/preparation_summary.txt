@@ -1,0 +1,29 @@
+======================================================================
+DATASET PREPARATION SUMMARY
+======================================================================
+
+RAW DATA:
+  Real images available: 2918
+  Fake images available: 4030
+  Total raw images:      6948
+
+QUALITY FILTERING:
+  Real images passed:    2918 / 2950 (98.9%)
+  Fake images passed:    4030 / 5112 (78.8%)
+
+SELECTED DATASET:
+  Real images:           600
+  Fake images:           600
+    +-- Realistic:       600
+    +-- Synthetic:       0
+  Synthetic ratio:       0.0%
+  Total selected:        1200
+  Class balance:         50.0% real
+
+QUALITY METRICS (Selected Images):
+  Real - Avg resolution: 541px
+  Real - Avg blur:       517.1
+  Real - Avg contrast:   63.9
+  Fake - Avg resolution: 676px
+  Fake - Avg blur:       3542.1
+  Fake - Avg contrast:   70.5

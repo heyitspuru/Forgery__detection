@@ -1,0 +1,23 @@
+================================================================================
+MOBILENET EXPANDED DATASET - EVALUATION REPORT
+================================================================================
+
+Test Accuracy: 99.44%
+Test Loss: 0.0152
+
+Classification Report:
+              precision    recall  f1-score   support
+
+        Fake     0.9890    1.0000    0.9945        90
+        Real     1.0000    0.9889    0.9944        90
+
+    accuracy                         0.9944       180
+   macro avg     0.9945    0.9944    0.9944       180
+weighted avg     0.9945    0.9944    0.9944       180
+
+
+Confusion Matrix:
+              Predicted
+           Fake    Real
+Actual Fake  90      0   
+       Real  1       89  

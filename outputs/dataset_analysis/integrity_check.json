@@ -1,0 +1,209 @@
+{
+  "total_images": {
+    "train": {
+      "real": 420,
+      "fake": 420
+    },
+    "val": {
+      "real": 90,
+      "fake": 90
+    },
+    "test": {
+      "real": 90,
+      "fake": 90
+    }
+  },
+  "duplicates_within_splits": {
+    "train/real": {
+      "0c82b2ccefec51daab8882bdf30a7006": [
+        "real_train_0002.jpg",
+        "real_train_0332.jpg"
+      ],
+      "3ba2d80d093a6e4d367cd0acd7d05cb3": [
+        "real_train_0010.jpg",
+        "real_train_0201.jpg"
+      ],
+      "dda64fd13d6887721c22ab35ff938171": [
+        "real_train_0013.jpg",
+        "real_train_0052.jpg"
+      ],
+      "d324792f9e35c2be571e5dbc9ed37c97": [
+        "real_train_0019.jpg",
+        "real_train_0418.jpg"
+      ],
+      "0148c27c417852ed8ad7b49244cbe30e": [
+        "real_train_0027.jpg",
+        "real_train_0168.jpg"
+      ],
+      "d0b7c041144d935e3a93bbaa90664648": [
+        "real_train_0038.jpg",
+        "real_train_0372.jpg"
+      ],
+      "a95b51f92ae8362089a19e7b4b415a31": [
+        "real_train_0041.jpg",
+        "real_train_0371.jpg"
+      ],
+      "3cfe8163b765d6bee80059729dd2d189": [
+        "real_train_0046.jpg",
+        "real_train_0406.jpg"
+      ],
+      "820cef2130f09a1321a953dfdf7efe76": [
+        "real_train_0048.jpg",
+        "real_train_0263.jpg"
+      ],
+      "e238fa2c52771fecefa1cde4b6fa328a": [
+        "real_train_0049.jpg",
+        "real_train_0410.jpg"
+      ],
+      "14649b86891b3eccf6cb99619128e0ef": [
+        "real_train_0082.jpg",
+        "real_train_0154.jpg"
+      ],
+      "3c3254794bd1fb3e2066a954af7ddfb5": [
+        "real_train_0089.jpg",
+        "real_train_0229.jpg"
+      ],
+      "bbb615387286faa0c60231860ce70595": [
+        "real_train_0090.jpg",
+        "real_train_0255.jpg"
+      ],
+      "7bf55ec6667c0346dc8088595a168878": [
+        "real_train_0113.jpg",
+        "real_train_0405.jpg"
+      ],
+      "03faf78569a533124bace9d4e05039e9": [
+        "real_train_0125.jpg",
+        "real_train_0155.jpg"
+      ],
+      "24fad561039dfd0b3a5814d3de000d15": [
+        "real_train_0135.jpg",
+        "real_train_0379.jpg"
+      ],
+      "caffbb7fdbf0f73f21f62420c8ce2638": [
+        "real_train_0144.jpg",
+        "real_train_0145.jpg"
+      ],
+      "950f0a11b00132f98b3117a61ea5080a": [
+        "real_train_0148.jpg",
+        "real_train_0361.jpg"
+      ],
+      "6dbaf9f21f64544b09fdd12383a58dd4": [
+        "real_train_0174.jpg",
+        "real_train_0365.jpg"
+      ],
+      "37bfdcd91998af1768ebd5a5ec1f4752": [
+        "real_train_0176.jpg",
+        "real_train_0386.jpg"
+      ],
+      "b7813d4c56529d6dd16d1413668cc6b8": [
+        "real_train_0199.jpg",
+        "real_train_0260.jpg"
+      ],
+      "039a82c49b8d083cf07d611592aba91a": [
+        "real_train_0205.jpg",
+        "real_train_0258.jpg"
+      ],
+      "9a446bb751dab5aee2dd5b3f44bd08fe": [
+        "real_train_0251.jpg",
+        "real_train_0302.jpg"
+      ],
+      "5928d2603fe87cfd53ddc7181840b927": [
+        "real_train_0254.jpg",
+        "real_train_0349.jpg"
+      ],
+      "3c4f7579724f41940ffbc711237f84aa": [
+        "real_train_0341.jpg",
+        "real_train_0399.jpg"
+      ],
+      "de99e867c3635605814466fd9bdbcb3e": [
+        "real_train_0352.jpg",
+        "real_train_0356.jpg"
+      ]
+    },
+    "train/fake": {
+      "551f49e5f194bff7f5fdf2ea7cf29f9d": [
+        "fake_train_0001.jpg",
+        "fake_train_0252.jpg",
+        "fake_train_0268.jpg"
+      ],
+      "c140e4983ff766853ded1677bbc02c5d": [
+        "fake_train_0007.jpg",
+        "fake_train_0098.jpg"
+      ],
+      "2cef99b9a8f592e7b92d98d7c9b35d95": [
+        "fake_train_0020.jpg",
+        "fake_train_0029.jpg"
+      ],
+      "ac7995c3fd95a0c2032798f6ea7a393a": [
+        "fake_train_0034.jpg",
+        "fake_train_0177.jpg"
+      ],
+      "429c80efc5bec95541d9c89eadfd812f": [
+        "fake_train_0037.jpg",
+        "fake_train_0235.jpg"
+      ],
+      "3301060becb2363594f4a5b8677e2214": [
+        "fake_train_0038.jpg",
+        "fake_train_0315.jpg"
+      ],
+      "abeb007cfddd6bf2a6a2e501b4294935": [
+        "fake_train_0050.jpg",
+        "fake_train_0051.jpg"
+      ],
+      "2040b2f265f102c2bfc2fb541a63cf60": [
+        "fake_train_0060.jpg",
+        "fake_train_0323.jpg"
+      ],
+      "d8ff5679bfefcd31ee3b24c92247c547": [
+        "fake_train_0061.jpg",
+        "fake_train_0105.jpg"
+      ],
+      "35218334c4125b91ad3113e22bdcfe00": [
+        "fake_train_0119.jpg",
+        "fake_train_0140.jpg"
+      ],
+      "99a6294a164e2153003e2110183aab62": [
+        "fake_train_0126.jpg",
+        "fake_train_0388.jpg"
+      ],
+      "022ded918e9e047f26b9c59d6685628b": [
+        "fake_train_0141.jpg",
+        "fake_train_0251.jpg"
+      ],
+      "0bcb7d6a09bccc1ff7cee38ba62b060b": [
+        "fake_train_0142.jpg",
+        "fake_train_0292.jpg"
+      ],
+      "026542ebdfd56e3a490f4cdc1187456a": [
+        "fake_train_0147.jpg",
+        "fake_train_0288.jpg"
+      ],
+      "141d4f41f35a4dd71336fb6469bcb318": [
+        "fake_train_0247.jpg",
+        "fake_train_0320.jpg"
+      ],
+      "35ac291ddc56776d18bf3e48e4fb7015": [
+        "fake_train_0308.jpg",
+        "fake_train_0391.jpg"
+      ]
+    },
+    "val/real": {
+      "e65432bad64fa3d4ccb94f83b36b4508": [
+        "real_val_0005.jpg",
+        "real_val_0032.jpg"
+      ]
+    },
+    "val/fake": {
+      "e1ce79dfd641a3579cf9c100c6d4700a": [
+        "fake_val_0030.jpg",
+        "fake_val_0074.jpg"
+      ]
+    }
+  },
+  "data_leakage": true,
+  "summary": {
+    "train_total": 840,
+    "val_total": 180,
+    "test_total": 180
+  }
+}

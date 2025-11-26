@@ -1,0 +1,31 @@
+======================================================================
+DATASET SPLIT SUMMARY
+======================================================================
+
+Source: data\prepared
+Destination: data/final
+
+Split Ratios: 70% / 15% / 15%
+
+TRAIN SPLIT:
+  Real: 420
+  Fake: 420
+  Total: 840
+  Balance: 50.0% real
+
+VAL SPLIT:
+  Real: 90
+  Fake: 90
+  Total: 180
+  Balance: 50.0% real
+
+TEST SPLIT:
+  Real: 90
+  Fake: 90
+  Total: 180
+  Balance: 50.0% real
+
+OVERALL:
+  Total Real: 600
+  Total Fake: 600
+  Grand Total: 1200

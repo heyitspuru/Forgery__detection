@@ -1,0 +1,22 @@
+# Streamlit Web Interface Requirements
+# Install with: pip install -r requirements_streamlit.txt
+
+# Core web framework
+streamlit>=1.28.0
+
+# Already installed (from main requirements.txt)
+tensorflow>=2.17.0
+numpy>=1.24.0
+opencv-python>=4.8.0
+pillow>=10.0.0
+pandas>=2.0.0
+
+# Additional visualization
+plotly>=5.17.0
+matplotlib>=3.7.0
+
+# Image processing enhancements
+scikit-image>=0.21.0
+
+# Utilities
+python-dateutil>=2.8.2

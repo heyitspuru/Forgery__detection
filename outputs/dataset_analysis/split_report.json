@@ -1,0 +1,31 @@
+{
+  "source": "data\\prepared",
+  "destination": "data/final",
+  "split_ratios": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "split_counts": {
+    "train": {
+      "real": 420,
+      "fake": 420,
+      "total": 840
+    },
+    "val": {
+      "real": 90,
+      "fake": 90,
+      "total": 180
+    },
+    "test": {
+      "real": 90,
+      "fake": 90,
+      "total": 180
+    }
+  },
+  "totals": {
+    "real": 600,
+    "fake": 600,
+    "total": 1200
+  }
+}

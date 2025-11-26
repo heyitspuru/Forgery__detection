@@ -1,0 +1,36 @@
+{
+  "experiment": "mobilenet_improved_v3_class_weights",
+  "config": {
+    "experiment_name": "mobilenet_improved_v3_class_weights",
+    "img_size": [
+      224,
+      224
+    ],
+    "batch_size": 32,
+    "epochs": 30,
+    "initial_lr": 0.0001,
+    "min_lr": 1e-07,
+    "use_class_weights": true,
+    "class_weight_real": 1.5,
+    "class_weight_fake": 1.0,
+    "dropout_rate": 0.5,
+    "l2_regularization": 0.0001,
+    "unfreeze_at": 100,
+    "dense_units": [
+      256,
+      128
+    ],
+    "aug_rotation": 0.15,
+    "aug_zoom": 0.15,
+    "aug_contrast": 0.2,
+    "early_stopping_patience": 15,
+    "reduce_lr_patience": 7,
+    "reduce_lr_factor": 0.5
+  },
+  "test_accuracy": 0.6315789222717285,
+  "test_precision": 0.6027397513389587,
+  "test_recall": 0.7719298005104065,
+  "test_auc": 0.6902123689651489,
+  "test_f1": 0.6769230836382976,
+  "timestamp": "2025-11-06T12:36:48.100585"
+}

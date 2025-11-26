@@ -1,0 +1,9 @@
+======================================================================
+DATASET CLEANING SUMMARY
+======================================================================
+
+Original: 728 images
+Cleaned:  718 images
+Removed:  10 images
+
+Backup location: data/backup_original

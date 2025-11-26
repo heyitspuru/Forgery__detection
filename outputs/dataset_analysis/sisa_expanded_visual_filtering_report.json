@@ -1,0 +1,10 @@
+{
+  "total_processed": 1139,
+  "aadhaar_count": 487,
+  "pan_count": 151,
+  "unknown_skipped": 501,
+  "duplicates_removed": 0,
+  "final_unique_count": 638,
+  "output_path": "data\\raw\\sisa_expanded_filtered",
+  "method": "visual_detection"
+}

@@ -1,0 +1,89 @@
+{
+  "total_images": 2556,
+  "document_types": {
+    "fingerprint": {
+      "count": 1471,
+      "percentage": 57.550860719874805,
+      "samples": [
+        "0f722dcd0c030ed4d8825c0fc53674a0_jpg.rf.40f2800f1f33e88b3cc8579e6ca20792.jpg",
+        "11_jpg.rf.be5e824a039a2975bf49e09084595f59.jpg",
+        "1446-can-passp_jpg.rf.3d4a46c18bd72b2eefd1711d7fc8996e.jpg",
+        "15_jpg.rf.11e0b936f264289d99f2e87a5e2f22d1.jpg",
+        "21_jpg.rf.24961a58e22500f6bee4cdfd5fafcb9e.jpg"
+      ],
+      "relevant": false
+    },
+    "driving_license": {
+      "count": 234,
+      "percentage": 9.15492957746479,
+      "samples": [
+        "Bihar-DL-IND3_jpg.rf.c274c06ebb2aba4e299bdbfa150bbf64.jpg",
+        "Chhatishgadh-DL-Shruti_png.rf.90e371b80852915526900d505e4a4735.jpg",
+        "Gujarat-DL-IND7_png.rf.55a7a1f09fdfa9e782696e85eed5cf59.jpg",
+        "UP-DL-IND10_jpg.rf.9e268f7cc17657b54f159949d0ca6d2c.jpg",
+        "5837Voter-ID-is-identifying-as-Driving-License_jpeg.rf.00c0bd8ddc23ec816e4b7ba10b6e9fc2.jpg"
+      ],
+      "relevant": false
+    },
+    "unknown": {
+      "count": 437,
+      "percentage": 17.09702660406886,
+      "samples": [
+        "c3_PNG.rf.b55dd9e6850a98bf1bc6c34e512d0cd6.jpg",
+        "c6_PNG.rf.34902ec7d8c364037664b74e6375f6c0.jpg",
+        "national-insurance-scam-card-1_jpg.rf.72a5ec9a31ec8a8a098a0e56ec8698ee.jpg",
+        "Rupay-10_png.rf.f48fd1c312e4675a7ddd806c30918d74.jpg",
+        "UnionPay-2_png.rf.007c5f5ff33629002a700562e636c33f.jpg"
+      ],
+      "relevant": false
+    },
+    "passport": {
+      "count": 183,
+      "percentage": 7.159624413145541,
+      "samples": [
+        "does_indian_passport_have_passport_book_number_jpg.rf.d4213408bf2b2450f292520b99ef05ae.jpg",
+        "india-launches-passport-seva-project-in-us-consulates-2018-11-30_jpg.rf.ee8ceabf2ba9230b4eb34a44b65f902a.jpg",
+        "passport-scan-2-1-1024_jpg.rf.6b3412f3231019a6f01753cfe595ab48.jpg",
+        "png-transparent-united-states-passport-indian-passport-indian-passport-passport-miscellaneous-template-electronics_jpg.rf.4db1c6ea84f89616c7674b0eed9b7af6.jpg",
+        "USApassport14_png.rf.309ec9f299527a4aa4bbceb192c1f118.jpg"
+      ],
+      "relevant": false
+    },
+    "pan": {
+      "count": 133,
+      "percentage": 5.203442879499217,
+      "samples": [
+        "Pan35_jpg.rf.2c0b2ed6bbdc7f415fc9473639e4a621.jpg",
+        "Pan40_jpg.rf.d4f538e8f711dceddcce108f172b7030.jpg",
+        "Pan47_jpg.rf.dc9a4a4986686a24607c47227a5a798f.jpg",
+        "Pan53_jpg.rf.4fc3a412184aed58bfc5a00f3c1f9931.jpg",
+        "Babita-pan_jpg.rf.96a73d5b3161d85b82c0e3ec4ce263e4.jpg"
+      ],
+      "relevant": true
+    },
+    "voter_id": {
+      "count": 85,
+      "percentage": 3.3255086071987483,
+      "samples": [
+        "prem_voter-id_5_jpeg.rf.099c763630309fda3529dc073c167fd5.jpg",
+        "Richard_voter-id_jpeg.rf.a5eaf4e0a2f75731bba5f4a968097140.jpg",
+        "Sunny_voter-id_jpeg.rf.67303e5880cf6c2d3deb89dda4bc9c4f.jpg",
+        "Animesh_VoterID_png.rf.1c8bdcd0b031282a8a43e5e2ac1a3f94.jpg",
+        "Animesh_VoterID_png.rf.433fa90caea8b71811a1198f457f5eeb.jpg"
+      ],
+      "relevant": false
+    },
+    "aadhaar": {
+      "count": 13,
+      "percentage": 0.5086071987480438,
+      "samples": [
+        "5838Aadhar-is-identified-as-SSN-US-_jpg.rf.25f5c21c9fd65920588507e8a9dc7983.jpg",
+        "5838Aadhar-is-identified-as-SSN-US-_jpg.rf.8a7a44ecb71f116cfd6555cc1b04c99d.jpg",
+        "5838Aadhar-is-identified-as-SSN-US-_jpg.rf.df3d41b2d368d55b04b08ac64a77da1c.jpg",
+        "appa-aadhaar-back-ver_jpeg.rf.2f14caf0f83c5e68540e75a0bf057087.jpg",
+        "appa-aadhaar-back-ver_jpeg.rf.4c657e02a06820b18e8c190e69591e9f.jpg"
+      ],
+      "relevant": true
+    }
+  }
+}

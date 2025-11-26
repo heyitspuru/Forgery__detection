@@ -1,0 +1,44 @@
+{
+  "mobilenet": {
+    "test_accuracy": 0.9944444298744202,
+    "test_loss": 0.01519058272242546,
+    "real_recall": 0.9888888888888889,
+    "fake_recall": 1.0,
+    "confusion_matrix": [
+      [
+        90,
+        0
+      ],
+      [
+        1,
+        89
+      ]
+    ]
+  },
+  "config": {
+    "img_size": [
+      224,
+      224
+    ],
+    "batch_size": 32,
+    "epochs": 15,
+    "learning_rate": 0.0001,
+    "dropout_rate": 0.5,
+    "unfreeze_at": 100,
+    "dense_units": [
+      256,
+      128
+    ],
+    "aug_rotation": 0.15,
+    "aug_zoom": 0.15,
+    "data_root": "data/final",
+    "model_save_path": "models/mobilenet_expanded.keras",
+    "output_dir": "outputs/model_comparison"
+  },
+  "dataset_info": {
+    "train_samples": 840,
+    "val_samples": 180,
+    "test_samples": 180,
+    "total": 1200
+  }
+}

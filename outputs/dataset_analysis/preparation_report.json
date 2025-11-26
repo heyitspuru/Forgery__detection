@@ -1,0 +1,64 @@
+{
+  "configuration": {
+    "target_total_size": 1200,
+    "class_balance": 0.5,
+    "max_synthetic_ratio": 0.4,
+    "min_resolution": 200,
+    "min_blur_score": 50,
+    "min_contrast": 25,
+    "min_brightness": 30,
+    "max_brightness": 230,
+    "raw_real_path": "data/raw/aadhaar_pan",
+    "raw_fake_path": "data/raw/sisa",
+    "output_path": "data/prepared",
+    "backup_path": "data/backup_prepared"
+  },
+  "raw_data": {
+    "real_total": 2918,
+    "fake_total": 4030,
+    "total": 6948
+  },
+  "quality_filtering": {
+    "real": {
+      "total": 2950,
+      "passed": 2918,
+      "failed_resolution": 0,
+      "failed_blur": 16,
+      "failed_contrast": 16,
+      "failed_brightness": 0,
+      "corrupted": 0
+    },
+    "fake": {
+      "total": 5112,
+      "passed": 4030,
+      "failed_resolution": 1002,
+      "failed_blur": 2,
+      "failed_contrast": 6,
+      "failed_brightness": 84,
+      "corrupted": 0
+    }
+  },
+  "selected_data": {
+    "real_count": 600,
+    "fake_count": 600,
+    "fake_realistic": 600,
+    "fake_synthetic": 0,
+    "synthetic_ratio": 0.0,
+    "total": 1200,
+    "class_balance": 0.5
+  },
+  "quality_metrics": {
+    "real": {
+      "avg_resolution": 541.0133333333333,
+      "avg_blur": 517.1454561852316,
+      "avg_contrast": 63.87101473686631,
+      "avg_brightness": 147.61136963322954
+    },
+    "fake": {
+      "avg_resolution": 675.9216666666666,
+      "avg_blur": 3542.146076072013,
+      "avg_contrast": 70.47960435244424,
+      "avg_brightness": 123.68774186844458
+    }
+  }
+}
